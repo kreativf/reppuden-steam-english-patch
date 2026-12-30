@@ -10,7 +10,7 @@ using System.Linq; using System.Reflection; using System.Security.Cryptography; 
 #else
 [assembly: AssemblyTitle("Nobunaga's Ambition: Reppuden - English translation")]
 #endif
-[assembly: AssemblyVersion("1.0.0.0")]
+[assembly: AssemblyVersion("1.1.0.0")]
 
 class Stop : Exception { public Stop(string m) : base(m) { } }
 class Item { public string Path, Old, New, Kind, Src, SrcHash; public long Size; }   // Old = "-": not in the original game; New = "=": must be unchanged

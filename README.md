@@ -20,6 +20,8 @@ A free fan translation of the PC version ([Steam app 628110](https://store.steam
 
 Windows may warn about an unknown publisher, because the program is not signed. The full source is in `src`, and `src/build.cmd` builds the same program with the compiler that comes with Windows.
 
+To update from an older version of this patch, let Steam verify the game files first, then install the new one.
+
 If you use another patch or mod, let Steam verify the game files first. The patch needs the original files and stops, without changing anything, if it finds others.
 
 ## Back to Japanese
